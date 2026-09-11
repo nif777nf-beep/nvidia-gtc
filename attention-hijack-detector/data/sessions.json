@@ -1,0 +1,572 @@
+[
+  {
+    "session_id": "sess_000",
+    "timestamp": "2026-09-03T10:24:40.742007",
+    "hour": 10,
+    "weekday": "Thursday",
+    "duration_minutes": 8,
+    "posts_viewed": [
+      "post_002",
+      "post_012",
+      "post_031",
+      "post_030",
+      "post_015",
+      "post_048",
+      "post_022",
+      "post_034",
+      "post_014",
+      "post_008",
+      "post_011",
+      "post_000",
+      "post_025"
+    ]
+  },
+  {
+    "session_id": "sess_001",
+    "timestamp": "2026-08-29T18:49:40.742007",
+    "hour": 18,
+    "weekday": "Saturday",
+    "duration_minutes": 5,
+    "posts_viewed": [
+      "post_039",
+      "post_019",
+      "post_003",
+      "post_009",
+      "post_022",
+      "post_026",
+      "post_006",
+      "post_030",
+      "post_023",
+      "post_020",
+      "post_016",
+      "post_048"
+    ]
+  },
+  {
+    "session_id": "sess_002",
+    "timestamp": "2026-09-08T19:01:40.742007",
+    "hour": 19,
+    "weekday": "Tuesday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_049",
+      "post_044",
+      "post_045",
+      "post_016",
+      "post_043",
+      "post_036",
+      "post_022",
+      "post_005",
+      "post_047",
+      "post_012",
+      "post_000",
+      "post_023",
+      "post_038",
+      "post_002"
+    ]
+  },
+  {
+    "session_id": "sess_003",
+    "timestamp": "2026-09-02T21:07:40.742007",
+    "hour": 21,
+    "weekday": "Wednesday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_034",
+      "post_006",
+      "post_020",
+      "post_035",
+      "post_046",
+      "post_048",
+      "post_019",
+      "post_024",
+      "post_039"
+    ]
+  },
+  {
+    "session_id": "sess_004",
+    "timestamp": "2026-09-09T10:39:40.742007",
+    "hour": 10,
+    "weekday": "Wednesday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_039",
+      "post_025",
+      "post_037",
+      "post_011",
+      "post_032"
+    ]
+  },
+  {
+    "session_id": "sess_005",
+    "timestamp": "2026-09-07T10:17:40.742007",
+    "hour": 10,
+    "weekday": "Monday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_011",
+      "post_024",
+      "post_040",
+      "post_038",
+      "post_030",
+      "post_000"
+    ]
+  },
+  {
+    "session_id": "sess_006",
+    "timestamp": "2026-09-04T10:23:40.742007",
+    "hour": 10,
+    "weekday": "Friday",
+    "duration_minutes": 8,
+    "posts_viewed": [
+      "post_014",
+      "post_042",
+      "post_038",
+      "post_036",
+      "post_008",
+      "post_022",
+      "post_035",
+      "post_004",
+      "post_020",
+      "post_002",
+      "post_012",
+      "post_034",
+      "post_005",
+      "post_018"
+    ]
+  },
+  {
+    "session_id": "sess_007",
+    "timestamp": "2026-08-30T20:53:40.742007",
+    "hour": 20,
+    "weekday": "Sunday",
+    "duration_minutes": 3,
+    "posts_viewed": [
+      "post_040",
+      "post_002",
+      "post_014",
+      "post_007",
+      "post_025",
+      "post_001",
+      "post_029",
+      "post_028",
+      "post_004",
+      "post_003",
+      "post_009"
+    ]
+  },
+  {
+    "session_id": "sess_008",
+    "timestamp": "2026-08-28T11:21:40.742007",
+    "hour": 11,
+    "weekday": "Friday",
+    "duration_minutes": 22,
+    "posts_viewed": [
+      "post_002",
+      "post_007",
+      "post_011",
+      "post_020",
+      "post_044",
+      "post_008",
+      "post_045",
+      "post_038",
+      "post_019",
+      "post_015",
+      "post_017"
+    ]
+  },
+  {
+    "session_id": "sess_009",
+    "timestamp": "2026-09-03T06:21:40.742007",
+    "hour": 6,
+    "weekday": "Thursday",
+    "duration_minutes": 15,
+    "posts_viewed": [
+      "post_011",
+      "post_042",
+      "post_047",
+      "post_025",
+      "post_026"
+    ]
+  },
+  {
+    "session_id": "sess_010",
+    "timestamp": "2026-08-31T10:54:40.742007",
+    "hour": 10,
+    "weekday": "Monday",
+    "duration_minutes": 3,
+    "posts_viewed": [
+      "post_024",
+      "post_044",
+      "post_005",
+      "post_004",
+      "post_013",
+      "post_006",
+      "post_023",
+      "post_020",
+      "post_019"
+    ]
+  },
+  {
+    "session_id": "sess_011",
+    "timestamp": "2026-09-03T19:14:40.742007",
+    "hour": 19,
+    "weekday": "Thursday",
+    "duration_minutes": 12,
+    "posts_viewed": [
+      "post_024",
+      "post_011",
+      "post_013",
+      "post_045",
+      "post_033",
+      "post_015",
+      "post_020"
+    ]
+  },
+  {
+    "session_id": "sess_012",
+    "timestamp": "2026-08-29T06:31:40.742007",
+    "hour": 6,
+    "weekday": "Saturday",
+    "duration_minutes": 12,
+    "posts_viewed": [
+      "post_009",
+      "post_005",
+      "post_016",
+      "post_006",
+      "post_033",
+      "post_008",
+      "post_026",
+      "post_035",
+      "post_023",
+      "post_048",
+      "post_007"
+    ]
+  },
+  {
+    "session_id": "sess_013",
+    "timestamp": "2026-09-01T18:30:40.742007",
+    "hour": 18,
+    "weekday": "Tuesday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_022",
+      "post_007",
+      "post_023",
+      "post_047",
+      "post_045"
+    ]
+  },
+  {
+    "session_id": "sess_014",
+    "timestamp": "2026-09-04T21:45:40.742007",
+    "hour": 21,
+    "weekday": "Friday",
+    "duration_minutes": 22,
+    "posts_viewed": [
+      "post_034",
+      "post_026",
+      "post_041",
+      "post_039",
+      "post_005",
+      "post_000",
+      "post_048",
+      "post_004",
+      "post_047",
+      "post_013",
+      "post_025",
+      "post_002",
+      "post_032",
+      "post_046",
+      "post_008"
+    ]
+  },
+  {
+    "session_id": "sess_015",
+    "timestamp": "2026-09-07T21:25:40.742007",
+    "hour": 21,
+    "weekday": "Monday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_033",
+      "post_037",
+      "post_038",
+      "post_009",
+      "post_049"
+    ]
+  },
+  {
+    "session_id": "sess_016",
+    "timestamp": "2026-08-28T06:50:40.742007",
+    "hour": 6,
+    "weekday": "Friday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_033",
+      "post_001",
+      "post_005",
+      "post_020",
+      "post_029",
+      "post_034",
+      "post_037",
+      "post_035"
+    ]
+  },
+  {
+    "session_id": "sess_017",
+    "timestamp": "2026-08-29T21:15:40.742007",
+    "hour": 21,
+    "weekday": "Saturday",
+    "duration_minutes": 15,
+    "posts_viewed": [
+      "post_000",
+      "post_013",
+      "post_006",
+      "post_010",
+      "post_011",
+      "post_027",
+      "post_044",
+      "post_038",
+      "post_039",
+      "post_007",
+      "post_047",
+      "post_008",
+      "post_019",
+      "post_023",
+      "post_037"
+    ]
+  },
+  {
+    "session_id": "sess_018",
+    "timestamp": "2026-09-05T21:35:40.742007",
+    "hour": 21,
+    "weekday": "Saturday",
+    "duration_minutes": 15,
+    "posts_viewed": [
+      "post_013",
+      "post_026",
+      "post_019",
+      "post_022",
+      "post_012"
+    ]
+  },
+  {
+    "session_id": "sess_019",
+    "timestamp": "2026-09-07T06:38:40.742007",
+    "hour": 6,
+    "weekday": "Monday",
+    "duration_minutes": 12,
+    "posts_viewed": [
+      "post_030",
+      "post_001",
+      "post_004",
+      "post_000",
+      "post_027",
+      "post_003",
+      "post_038",
+      "post_043",
+      "post_010",
+      "post_013",
+      "post_008"
+    ]
+  },
+  {
+    "session_id": "sess_020",
+    "timestamp": "2026-09-02T17:00:40.742007",
+    "hour": 17,
+    "weekday": "Wednesday",
+    "duration_minutes": 12,
+    "posts_viewed": [
+      "post_010",
+      "post_049",
+      "post_046",
+      "post_011",
+      "post_029",
+      "post_001",
+      "post_045",
+      "post_034",
+      "post_000",
+      "post_002",
+      "post_021",
+      "post_024",
+      "post_027",
+      "post_031",
+      "post_015"
+    ]
+  },
+  {
+    "session_id": "sess_021",
+    "timestamp": "2026-08-29T11:48:40.742007",
+    "hour": 11,
+    "weekday": "Saturday",
+    "duration_minutes": 15,
+    "posts_viewed": [
+      "post_045",
+      "post_005",
+      "post_043",
+      "post_029",
+      "post_002",
+      "post_013",
+      "post_011",
+      "post_024",
+      "post_036",
+      "post_037",
+      "post_048",
+      "post_026"
+    ]
+  },
+  {
+    "session_id": "sess_022",
+    "timestamp": "2026-09-03T05:53:40.742007",
+    "hour": 5,
+    "weekday": "Thursday",
+    "duration_minutes": 22,
+    "posts_viewed": [
+      "post_036",
+      "post_021",
+      "post_000",
+      "post_020",
+      "post_005",
+      "post_017",
+      "post_026",
+      "post_049",
+      "post_006"
+    ]
+  },
+  {
+    "session_id": "sess_023",
+    "timestamp": "2026-09-05T11:46:40.742007",
+    "hour": 11,
+    "weekday": "Saturday",
+    "duration_minutes": 12,
+    "posts_viewed": [
+      "post_032",
+      "post_001",
+      "post_035",
+      "post_031",
+      "post_012",
+      "post_000",
+      "post_013",
+      "post_022",
+      "post_026",
+      "post_034",
+      "post_028",
+      "post_030"
+    ]
+  },
+  {
+    "session_id": "sess_024",
+    "timestamp": "2026-09-04T18:59:40.742007",
+    "hour": 18,
+    "weekday": "Friday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_017",
+      "post_038",
+      "post_041",
+      "post_032",
+      "post_030"
+    ]
+  },
+  {
+    "session_id": "sess_025",
+    "timestamp": "2026-09-10T20:29:40.742007",
+    "hour": 20,
+    "weekday": "Thursday",
+    "duration_minutes": 45,
+    "posts_viewed": [
+      "post_024",
+      "post_026",
+      "post_029",
+      "post_042",
+      "post_039",
+      "post_001",
+      "post_003",
+      "post_030",
+      "post_019",
+      "post_011",
+      "post_047"
+    ]
+  },
+  {
+    "session_id": "sess_026",
+    "timestamp": "2026-09-05T20:20:40.742007",
+    "hour": 20,
+    "weekday": "Saturday",
+    "duration_minutes": 15,
+    "posts_viewed": [
+      "post_006",
+      "post_003",
+      "post_001",
+      "post_018",
+      "post_040",
+      "post_008",
+      "post_039",
+      "post_016",
+      "post_013",
+      "post_019",
+      "post_037",
+      "post_011"
+    ]
+  },
+  {
+    "session_id": "sess_027",
+    "timestamp": "2026-09-01T19:37:40.742007",
+    "hour": 19,
+    "weekday": "Tuesday",
+    "duration_minutes": 22,
+    "posts_viewed": [
+      "post_027",
+      "post_023",
+      "post_016",
+      "post_038",
+      "post_028",
+      "post_029",
+      "post_009"
+    ]
+  },
+  {
+    "session_id": "sess_028",
+    "timestamp": "2026-09-10T10:58:40.742007",
+    "hour": 10,
+    "weekday": "Thursday",
+    "duration_minutes": 3,
+    "posts_viewed": [
+      "post_001",
+      "post_023",
+      "post_024",
+      "post_042",
+      "post_019",
+      "post_009",
+      "post_032",
+      "post_034",
+      "post_003",
+      "post_012",
+      "post_011"
+    ]
+  },
+  {
+    "session_id": "sess_029",
+    "timestamp": "2026-09-02T17:50:40.742007",
+    "hour": 17,
+    "weekday": "Wednesday",
+    "duration_minutes": 8,
+    "posts_viewed": [
+      "post_004",
+      "post_008",
+      "post_044",
+      "post_021",
+      "post_042",
+      "post_043",
+      "post_026",
+      "post_031",
+      "post_041",
+      "post_012",
+      "post_040",
+      "post_033",
+      "post_032",
+      "post_024",
+      "post_037"
+    ]
+  }
+]

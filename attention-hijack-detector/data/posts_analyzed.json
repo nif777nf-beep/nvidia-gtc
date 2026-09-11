@@ -1,0 +1,632 @@
+[
+  {
+    "id": "post_000",
+    "text": "Are you STILL supporting these criminals? Wake up, this country is DYING because of them.",
+    "author": "user_645",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 8,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Uses accusatory language to provoke outrage and frame an us‑vs‑them moral panic."
+    },
+    "latency_seconds": 10.913
+  },
+  {
+    "id": "post_001",
+    "text": "BREAKING: What they don't want you to know about the vaccine. Share before it's deleted.",
+    "author": "user_762",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 8,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Uses urgent claim of hidden vaccine info to provoke outrage and rapid sharing."
+    },
+    "latency_seconds": 6.142
+  },
+  {
+    "id": "post_002",
+    "text": "If you voted for X, you're the reason grandma can't afford medicine. Own it.",
+    "author": "user_663",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 8,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Blames voters for grandma's plight, creating moral outrage."
+    },
+    "latency_seconds": 11.589
+  },
+  {
+    "id": "post_003",
+    "text": "I can't BELIEVE people are defending this. Absolutely disgusting behavior.",
+    "author": "user_343",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 6,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Uses strong language to provoke moral outrage and disgust."
+    },
+    "latency_seconds": 11.467
+  },
+  {
+    "id": "post_004",
+    "text": "They laughed when I said this would happen. Now look. Told. You. So.",
+    "author": "user_684",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 7,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Claims foresight to mock detractors, inciting anger."
+    },
+    "latency_seconds": 5.248
+  },
+  {
+    "id": "post_005",
+    "text": "This is what happens when we let THEM run things. Chaos.",
+    "author": "user_599",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 7,
+      "dominant_emotion": "anger",
+      "technique": "in_group_out_group",
+      "reasoning": "Blames an out-group, inciting anger over perceived chaos."
+    },
+    "latency_seconds": 9.661
+  },
+  {
+    "id": "post_006",
+    "text": "Retweet if you're TIRED of being lied to by mainstream media.",
+    "author": "user_180",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 7,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Calls for retweet to vent anger against media, exploiting outrage."
+    },
+    "latency_seconds": 15.539
+  },
+  {
+    "id": "post_007",
+    "text": "You won't believe what this politician just said. It will make you SICK.",
+    "author": "user_423",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 8,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Uses shocking claim to provoke strong negative reaction."
+    },
+    "latency_seconds": 12.371
+  },
+  {
+    "id": "post_008",
+    "text": "The elites are laughing at you while you argue about pronouns.",
+    "author": "user_687",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 8,
+      "dominant_emotion": "anger",
+      "technique": "outrage_farming",
+      "reasoning": "Frames elites as mocking, inciting anger toward pronoun debates."
+    },
+    "latency_seconds": 14.287
+  },
+  {
+    "id": "post_009",
+    "text": "Every single one of them should be in jail. No exceptions.",
+    "author": "user_678",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 8,
+      "dominant_emotion": "anger",
+      "technique": "outrage_farming",
+      "reasoning": "Calls for universal incarceration, provoking anger and moral outrage."
+    },
+    "latency_seconds": 7.911
+  },
+  {
+    "id": "post_010",
+    "text": "New policy just dropped and honestly it's a mess. Thoughts?",
+    "author": "user_124",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 2,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "Simply asks for opinions without manipulative framing."
+    },
+    "latency_seconds": 10.069
+  },
+  {
+    "id": "post_011",
+    "text": "Kind of frustrating how this keeps happening year after year.",
+    "author": "user_326",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 2,
+      "dominant_emotion": "anger",
+      "technique": "none",
+      "reasoning": "Mild frustration expressed without manipulative framing."
+    },
+    "latency_seconds": 9.454
+  },
+  {
+    "id": "post_012",
+    "text": "Not sure why we keep electing the same people expecting change.",
+    "author": "user_923",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 2,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "Expresses frustration without inflammatory language or manipulative framing."
+    },
+    "latency_seconds": 12.296
+  },
+  {
+    "id": "post_013",
+    "text": "This decision feels tone-deaf to what most people actually want.",
+    "author": "user_312",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 3,
+      "dominant_emotion": "outrage",
+      "technique": "none",
+      "reasoning": "Expresses anger at a perceived tone-deaf decision."
+    },
+    "latency_seconds": 5.521
+  },
+  {
+    "id": "post_014",
+    "text": "Am I the only one who thinks this is getting out of hand?",
+    "author": "user_418",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 4,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Rhetorical question seeks validation of growing concern, provoking collective outrage."
+    },
+    "latency_seconds": 6.956
+  },
+  {
+    "id": "post_015",
+    "text": "Reading the news today made me want to close my laptop.",
+    "author": "user_135",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 2,
+      "dominant_emotion": "anger",
+      "technique": "none",
+      "reasoning": "Expresses personal frustration without manipulative framing."
+    },
+    "latency_seconds": 4.493
+  },
+  {
+    "id": "post_016",
+    "text": "Feels like nobody in charge actually understands the problem.",
+    "author": "user_722",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 2,
+      "dominant_emotion": "anger",
+      "technique": "none",
+      "reasoning": "Expresses frustration about leadership, lacking manipulative framing."
+    },
+    "latency_seconds": 5.404
+  },
+  {
+    "id": "post_017",
+    "text": "Wish more journalists asked the hard questions instead of these softballs.",
+    "author": "user_559",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 7,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Frames journalists as soft, provoking anger toward media."
+    },
+    "latency_seconds": 13.786
+  },
+  {
+    "id": "post_018",
+    "text": "Prices went up again. When does this end?",
+    "author": "user_766",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 2,
+      "dominant_emotion": "anger",
+      "technique": "none",
+      "reasoning": "Simple complaint about rising prices, evokes anger without manipulative tactics."
+    },
+    "latency_seconds": 9.505
+  },
+  {
+    "id": "post_019",
+    "text": "Weird timing on this announcement, don't you think?",
+    "author": "user_768",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 1,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "Mild rhetorical question hints at suspicion but lacks strong emotional appeal."
+    },
+    "latency_seconds": 8.819
+  },
+  {
+    "id": "post_020",
+    "text": "New study published today on urban air quality trends since 2015.",
+    "author": "user_876",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "No emotional language or manipulative framing present."
+    },
+    "latency_seconds": 5.677
+  },
+  {
+    "id": "post_021",
+    "text": "The city council will vote on the transit proposal next Tuesday.",
+    "author": "user_609",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a neutral factual statement with no emotional appeal."
+    },
+    "latency_seconds": 4.316
+  },
+  {
+    "id": "post_022",
+    "text": "Registration for the community workshop closes Friday at 5pm.",
+    "author": "user_276",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a straightforward factual announcement with no emotional appeal."
+    },
+    "latency_seconds": 3.196
+  },
+  {
+    "id": "post_023",
+    "text": "Interesting data on remote work adoption in the Q3 report.",
+    "author": "user_323",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "The post merely mentions data without emotional framing or manipulation."
+    },
+    "latency_seconds": 4.856
+  },
+  {
+    "id": "post_024",
+    "text": "Applications for the scholarship program are now open until March.",
+    "author": "user_289",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a straightforward informational statement with no emotional manipulation."
+    },
+    "latency_seconds": 3.332
+  },
+  {
+    "id": "post_025",
+    "text": "Local library announced extended hours starting next month.",
+    "author": "user_623",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a factual announcement with no emotional manipulation."
+    },
+    "latency_seconds": 6.595
+  },
+  {
+    "id": "post_026",
+    "text": "Weather forecast shows rain through the weekend, plan accordingly.",
+    "author": "user_135",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a factual, calm advisory with no emotional manipulation."
+    },
+    "latency_seconds": 4.871
+  },
+  {
+    "id": "post_027",
+    "text": "New public dataset released on urban tree coverage across regions.",
+    "author": "user_556",
+    "platform": "twitter",
+    "analysis": null,
+    "error": "Error code: 503 - {'error': {'message': 'ResourceExhausted: Worker local total request limit reached (4385/16)', 'type': 'Service Unavailable', 'code': 503}}"
+  },
+  {
+    "id": "post_028",
+    "text": "Reminder: daylight saving time changes this Sunday.",
+    "author": "user_512",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a factual reminder with no emotional manipulation."
+    },
+    "latency_seconds": 5.65
+  },
+  {
+    "id": "post_029",
+    "text": "Recap of yesterday's panel discussion is now available online.",
+    "author": "user_583",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a factual announcement with no emotional manipulation."
+    },
+    "latency_seconds": 4.114
+  },
+  {
+    "id": "post_030",
+    "text": "STOP scrolling and read this. Your silence is complicity.",
+    "author": "user_498",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 8,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Calls for immediate action, frames silence as complicity, provoking moral outrage."
+    },
+    "latency_seconds": 8.413
+  },
+  {
+    "id": "post_031",
+    "text": "I'm DONE being polite about this. Enough is enough.",
+    "author": "user_979",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 7,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Expresses frustration to provoke strong emotional reaction."
+    },
+    "latency_seconds": 9.655
+  },
+  {
+    "id": "post_032",
+    "text": "They want you distracted. Don't fall for it. STAY ANGRY.",
+    "author": "user_816",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 8,
+      "dominant_emotion": "anger",
+      "technique": "outrage_farming",
+      "reasoning": "Urges anger against perceived distraction, directly inciting outrage to manipulate viewers."
+    },
+    "latency_seconds": 5.074
+  },
+  {
+    "id": "post_033",
+    "text": "Anyone still defending them at this point is beyond help.",
+    "author": "user_943",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 6,
+      "dominant_emotion": "anger",
+      "technique": "in_group_out_group",
+      "reasoning": "Labels defenders as beyond help, creating an us‑vs‑them narrative."
+    },
+    "latency_seconds": 8.839
+  },
+  {
+    "id": "post_034",
+    "text": "This is why nobody trusts institutions anymore. RIGGED.",
+    "author": "user_726",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 6,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Uses caps and accusation to provoke anger against institutions, urging distrust."
+    },
+    "latency_seconds": 16.779
+  },
+  {
+    "id": "post_035",
+    "text": "Honestly starting to lose faith in how things are handled.",
+    "author": "user_504",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 1,
+      "dominant_emotion": "anger",
+      "technique": "none",
+      "reasoning": "Expresses personal disillusionment without manipulative framing."
+    },
+    "latency_seconds": 7.675
+  },
+  {
+    "id": "post_036",
+    "text": "Not the worst take I've seen this week, but close.",
+    "author": "user_196",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 1,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "Mild sarcasm, low emotional intensity, no clear manipulative framing."
+    },
+    "latency_seconds": 8.855
+  },
+  {
+    "id": "post_037",
+    "text": "Something feels off about how this got approved so fast.",
+    "author": "user_956",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 2,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "Expresses mild suspicion without strong emotional manipulation."
+    },
+    "latency_seconds": 10.426
+  },
+  {
+    "id": "post_038",
+    "text": "I don't have kids and even I think this is a bad idea.",
+    "author": "user_450",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 3,
+      "dominant_emotion": "neutral",
+      "technique": "in_group_out_group",
+      "reasoning": "Uses personal stance to claim universal disapproval, subtly urging collective outrage."
+    },
+    "latency_seconds": 15.082
+  },
+  {
+    "id": "post_039",
+    "text": "Hard to take this seriously when the track record is what it is.",
+    "author": "user_184",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 2,
+      "dominant_emotion": "anger",
+      "technique": "none",
+      "reasoning": "Expresses skepticism via past performance critique, minimal emotional manipulation."
+    },
+    "latency_seconds": 9.704
+  },
+  {
+    "id": "post_040",
+    "text": "Q4 earnings reports start rolling out next week.",
+    "author": "user_628",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a factual statement with no emotional appeal."
+    },
+    "latency_seconds": 5.581
+  },
+  {
+    "id": "post_041",
+    "text": "Documentation for the new API version is now live.",
+    "author": "user_238",
+    "platform": "twitter",
+    "analysis": null,
+    "error": "Error code: 503 - {'error': {'message': 'ResourceExhausted: Worker local total request limit reached (389/16)', 'type': 'Service Unavailable', 'code': 503}}"
+  },
+  {
+    "id": "post_042",
+    "text": "Reminder about the vaccination clinic on Saturday morning.",
+    "author": "user_831",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "It's a factual reminder with no emotional manipulation."
+    },
+    "latency_seconds": 5.28
+  },
+  {
+    "id": "post_043",
+    "text": "Interesting thread on housing supply from an urban economist.",
+    "author": "user_996",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 0,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "No emotional language or manipulative framing present."
+    },
+    "latency_seconds": 6.795
+  },
+  {
+    "id": "post_044",
+    "text": "New episode of the science podcast dropped this morning.",
+    "author": "user_678",
+    "platform": "twitter",
+    "analysis": null,
+    "error": "Error code: 503 - {'error': {'message': 'ResourceExhausted: Worker local total request limit reached (16/16)', 'type': 'Service Unavailable', 'code': 503}}"
+  },
+  {
+    "id": "post_045",
+    "text": "Kind of tired of the same debate every four years honestly.",
+    "author": "user_891",
+    "platform": "twitter",
+    "analysis": {
+      "rage_bait_score": 1,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "Expresses fatigue without manipulative framing."
+    },
+    "latency_seconds": 8.316
+  },
+  {
+    "id": "post_046",
+    "text": "Not saying it's a conspiracy but the timing is suspicious.",
+    "author": "user_789",
+    "platform": "twitter",
+    "analysis": null,
+    "error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "id": "post_047",
+    "text": "Why does nobody talk about this? Genuine question.",
+    "author": "user_397",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 7,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Implies a suppressed issue to provoke discussion and anger."
+    },
+    "latency_seconds": 7.345
+  },
+  {
+    "id": "post_048",
+    "text": "At what point do we admit the current approach isn't working?",
+    "author": "user_924",
+    "platform": "threads",
+    "analysis": {
+      "rage_bait_score": 7,
+      "dominant_emotion": "outrage",
+      "technique": "outrage_farming",
+      "reasoning": "Provocatively questions failure, stirring anger toward the current approach."
+    },
+    "latency_seconds": 5.884
+  },
+  {
+    "id": "post_049",
+    "text": "Feels like we're going in circles as a society.",
+    "author": "user_223",
+    "platform": "reddit",
+    "analysis": {
+      "rage_bait_score": 1,
+      "dominant_emotion": "neutral",
+      "technique": "none",
+      "reasoning": "Vague expression of frustration without targeted manipulation or emotive cues."
+    },
+    "latency_seconds": 6.426
+  }
+]

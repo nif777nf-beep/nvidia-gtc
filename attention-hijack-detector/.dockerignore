@@ -1,0 +1,13 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.git/
+.gitignore
+README.md
+*.png
+*.jpg
+test_nemotron.py
+generate_data.py
+analyze_posts.py
+benchmark-embeddings.py

@@ -1,0 +1,16 @@
+{
+  "hardware_type": "CPU",
+  "hardware_name": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "device": "cpu",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "num_posts": 50,
+  "embedding_dim": 384,
+  "model_load_seconds": 61.842,
+  "runs_seconds": [
+    0.046,
+    0.041,
+    0.042
+  ],
+  "avg_seconds": 0.043,
+  "throughput_posts_per_second": 1156.23
+}

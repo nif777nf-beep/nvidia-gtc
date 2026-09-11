@@ -1,0 +1,16 @@
+{
+  "hardware_type": "GPU",
+  "hardware_name": "NVIDIA L4",
+  "device": "cuda",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "num_posts": 50,
+  "embedding_dim": 384,
+  "model_load_seconds": 4.462,
+  "runs_seconds": [
+    0.02,
+    0.017,
+    0.016
+  ],
+  "avg_seconds": 0.018,
+  "throughput_posts_per_second": 2835.38
+}

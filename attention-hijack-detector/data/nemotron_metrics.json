@@ -1,0 +1,11 @@
+{
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "backend": "NVIDIA NIM API (build.nvidia.com) \u2014 GPU-accelerated",
+  "total_posts": 50,
+  "successful": 46,
+  "total_wall_time_seconds": 448.7,
+  "avg_latency_per_post_seconds": 8.264,
+  "min_latency_seconds": 3.196,
+  "max_latency_seconds": 16.779,
+  "throughput_posts_per_minute": 6.15
+}

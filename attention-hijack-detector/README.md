@@ -7,8 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GTC Berlin](https://img.shields.io/badge/%23NVIDIAGTC-Berlin_Golden_Ticket-76B900?style=flat)](https://www.nvidia.com/gtc/)
 
-**🌐 Live demo:** https://attention-hijack-861790565574.us-central1.run.app
-
+<!-- TODO: replace with real screenshot of the dashboard hero -->
 ![Dashboard preview](docs/screenshots/dashboard-hero.png)
 
 ---
@@ -28,26 +27,8 @@ Social feeds are optimized for one thing: keeping you scrolling. Outrage, fear, 
 - 🔍 **Live post analyzer** — paste any tweet, Reddit comment, or LinkedIn post. Nemotron returns a 0-10 rage-bait score, the manipulation technique detected, and a one-line explanation.
 - ⚡ **Real GPU vs CPU benchmark** — same embedding workload on a consumer laptop CPU vs an NVIDIA L4 running on Vertex AI Workbench. No marketing numbers, real measurements.
 
-### Attention Hijack Heatmap
-![Heatmap](docs/screenshots/heatmap.png)
-
-### Live Post Analyzer
-![Live analyzer](docs/screenshots/live-analyzer.png)
-
-### GPU vs CPU Benchmark
-![GPU vs CPU](docs/screenshots/gpu-vs-cpu.png)
-
----
-
-## Where This Scales Next 🚀
-
-The same reasoning + speed loop unlocks entirely different problems:
-
-- 📈 **Marketing at seasonal peaks** — Black Friday, Christmas, back-to-school. When millions of users react in real time, whoever processes sentiment first ships the winning ad. Speed is the moat.
-- 🗳 **Political campaigns** — measure how emotional manipulation moves across regions and time windows in real time, not weeks later in a post-mortem PDF.
-- 🧠 **Behavioral neuroscience** — model an entire virtual population as a graph: users as nodes, posts as edges weighted by emotional exposure. Study how outrage propagates, which nodes are super-spreaders of manipulation, and where a small intervention breaks the cascade.
-
-The bottleneck was never "can we analyze content." It was "can we analyze it fast enough for the analysis to still matter." NVIDIA Nemotron + Google Cloud GPU infrastructure shrinks that latency window from days to seconds.
+<!-- TODO: 2×2 grid of screenshots, one per tab -->
+![Features](docs/screenshots/features-grid.png)
 
 ---
 
@@ -99,8 +80,8 @@ cd nvidia-gtc/attention-hijack-detector
 
 # 2. Virtual env
 python -m venv venv
-.\venv\Scripts\Activate.ps1      # Windows PowerShell
-# source venv/bin/activate       # Linux / macOS
+source venv/Scripts/activate      # Windows Git Bash / PowerShell
+# source venv/bin/activate        # Linux / macOS
 
 # 3. Install
 pip install -r requirements.txt
@@ -142,6 +123,7 @@ python benchmark-embeddings.py
    # Produces data/benchmark_gpu_l4.json
 ```
 
+<!-- TODO: replace with real nvidia-smi screenshot -->
 ![NVIDIA-SMI on Vertex AI](docs/screenshots/nvidia-smi.png)
 
 ---
@@ -198,7 +180,7 @@ gcloud run deploy attention-hijack \
   --region $REGION \
   --allow-unauthenticated \
   --port 8080 \
-  --memory 2Gi \
+  --memory 1Gi \
   --set-secrets NVIDIA_API_KEY=nvidia-api-key:latest
 ```
 
@@ -227,7 +209,6 @@ Time-boxed to a few hours. Synthetic posts + simulated scroll sessions let the p
 - 🔒 **Self-host Nemotron on L4** for real-time low-latency inference (needs quota increase).
 - 📥 **Real X/Twitter data import** via the official archive export.
 - 🧩 **Chrome extension** that blurs high rage-bait posts in-feed based on a per-user vulnerability profile.
-- 🕸 **Graph-based propagation model** — behavioral neuroscience use case.
 - 🌍 **Multilingual support** — currently English only.
 
 ---
